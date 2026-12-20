@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammed-osamaa.github.io/clearmind-press-books/sitemap.xml
